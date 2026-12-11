@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Your cleaning details | The Carpet Cleaning Company</title>
+  <meta property="og:title" content="Your cleaning details">
+  <meta property="og:description" content="Complete your details for The Carpet Cleaning Company.">
+  <meta property="og:image" content="https://www.thecarpetcleaningcrew.co.uk/assets/img/logo.webp">
+  <style>body{font:16px/1.6 system-ui,sans-serif;color:#17364e;background:#eff6fa;margin:0;display:grid;min-height:100vh;place-items:center}.card{background:white;padding:2.5rem;border-radius:18px;text-align:center;max-width:440px;margin:1rem;box-shadow:0 10px 30px #17364e19}img{width:120px}h1{font-size:1.6rem}a{color:#1267a5}</style>
+</head>
+<body><main class="card"><img src="/assets/img/logo.webp" alt="The Carpet Cleaning Company"><h1>Your cleaning details</h1><p id="message">Opening your secure form…</p><noscript>Please enable JavaScript to open your personal form, or ask Paul for assistance.</noscript></main>
+<script>
+  const ref = new URLSearchParams(location.search).get('ref') || '';
+  if (/^[A-Za-z0-9_-]{22}$/.test(ref)) {
+    location.replace('https://carpet-cleaning-crm.onrender.com/f/' + ref);
+  } else {
+    document.getElementById('message').textContent = 'This form link is incomplete. Please ask Paul for a new link.';
+  }
+</script></body>
+</html>
